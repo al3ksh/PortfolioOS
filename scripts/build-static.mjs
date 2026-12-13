@@ -142,7 +142,7 @@ function standalonePage(lang, { title, body, head = '', css = 'css/static.css' }
     ${head}
     <title>${esc(title)}</title>
     <link rel="icon" href="data:image/svg+xml,${encodeURIComponent(LOGO.replace(' aria-hidden="true"', ' xmlns="http://www.w3.org/2000/svg"'))}">
-    <link rel="stylesheet" href="${css}?v=22">${css === 'css/static.css' ? `
+    <link rel="stylesheet" href="${css}?v=22">${css.endsWith('css/static.css') ? `
     <script>try{if(localStorage.getItem('homeTheme')==='light')document.documentElement.dataset.theme='light'}catch(e){}</script>` : ''}
 </head>
 <body>
@@ -695,7 +695,8 @@ function renderNotFound() {
         </div>
     </main>
 </div>`;
-    return standalonePage('en', { title: `404 | ${Profile.name}`, head: '<meta name="robots" content="noindex">', body });
+    // Served at any depth (/a/b/c), so the stylesheet needs a root-relative path
+    return standalonePage('en', { title: `404 | ${Profile.name}`, head: '<meta name="robots" content="noindex">', body, css: '/css/static.css' });
 }
 
 function renderSitemap() {
