@@ -4,8 +4,8 @@
  * (scripts/build-static.mjs), so the three never drift apart.
  */
 
-import { Profile, featuredProjects } from './config.js?v=21';
-import { t, loc } from './i18n.js?v=21';
+import { Profile, featuredProjects } from './config.js?v=22';
+import { t, loc } from './i18n.js?v=22';
 
 export const WIDTH = 58;
 

@@ -6,11 +6,11 @@
  * Plus the instant ones that belong with them: ipconfig, tasklist, taskkill.
  */
 
-import { WindowManager } from '../managers/WindowManager.js?v=21';
-import { SoundManager } from '../managers/SoundManager.js?v=21';
-import { VFS } from '../vfs.js?v=21';
-import { NotepadApp } from './NotepadApp.js?v=21';
-import { Profile } from '../config.js?v=21';
+import { WindowManager } from '../managers/WindowManager.js?v=22';
+import { SoundManager } from '../managers/SoundManager.js?v=22';
+import { VFS } from '../vfs.js?v=22';
+import { NotepadApp } from './NotepadApp.js?v=22';
+import { Profile } from '../config.js?v=22';
 
 export const CANCEL = Symbol('cancel');
 

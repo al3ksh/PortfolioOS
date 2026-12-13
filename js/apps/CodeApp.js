@@ -10,12 +10,12 @@
  * No dependencies: the editor is a transparent textarea over a coloured <pre>.
  */
 
-import { Icons } from '../icons.js?v=21';
-import { t } from '../i18n.js?v=21';
-import { SoundManager } from '../managers/SoundManager.js?v=21';
-import { DialogManager } from '../managers/DialogManager.js?v=21';
-import { WindowManager } from '../managers/WindowManager.js?v=21';
-import { VFS } from '../vfs.js?v=21';
+import { Icons } from '../icons.js?v=22';
+import { t } from '../i18n.js?v=22';
+import { SoundManager } from '../managers/SoundManager.js?v=22';
+import { DialogManager } from '../managers/DialogManager.js?v=22';
+import { WindowManager } from '../managers/WindowManager.js?v=22';
+import { VFS } from '../vfs.js?v=22';
 
 const BS = String.fromCharCode(92);
 const PATH_KEY = 'code-path';

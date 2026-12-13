@@ -613,6 +613,9 @@ h1, h2, h3, h4, p { margin: 0; }
 .hp { position: absolute; left: -9999px; }
 .turnstile { max-width: 100%; overflow: hidden; }
 .turnstile:empty { display: none; }
+.turnstile-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; }
+.turnstile-row:has(.turnstile:empty) { display: none; }
+.turnstile-note { flex: 1 1 160px; margin: 0; color: var(--ink-3); font-size: 12px; font-style: italic; }
 
 .form-note { color: var(--ink-3); font-size: 12px; }
 .form-foot { display: flex; align-items: center; gap: 12px; }

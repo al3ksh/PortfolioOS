@@ -2,11 +2,11 @@
  * Contact App - Contact form with email simulation
  */
 
-import { Icons } from '../icons.js?v=21';
-import { Profile, githubUrl } from '../config.js?v=21';
-import { t, lang } from '../i18n.js?v=21';
-import { SoundManager } from '../managers/SoundManager.js?v=21';
-import { enhanceSelects } from '../winSelect.js?v=21';
+import { Icons } from '../icons.js?v=22';
+import { Profile, githubUrl } from '../config.js?v=22';
+import { t, lang } from '../i18n.js?v=22';
+import { SoundManager } from '../managers/SoundManager.js?v=22';
+import { enhanceSelects } from '../winSelect.js?v=22';
 
 const escapeHtml = (value) => {
     const div = document.createElement('div');
@@ -72,7 +72,7 @@ export const ContactApp = {
                             placeholder="${t('contact.messagePlaceholder')}" required></textarea>
                     </div>
 
-                    ${Profile.turnstileSiteKey ? '<div class="form-group contact-turnstile" id="contactTurnstile"></div>' : ''}
+                    ${Profile.turnstileSiteKey ? `<div class="form-group contact-turnstile"><div id="contactTurnstile"></div><p class="contact-turnstile-note">${t('contact.botNote')}</p></div>` : ''}
 
                     <div class="form-actions">
                         <button type="submit" class="win-btn win-btn-primary"${Profile.turnstileSiteKey ? ' disabled' : ''}>

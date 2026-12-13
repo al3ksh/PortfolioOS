@@ -142,7 +142,7 @@ function standalonePage(lang, { title, body, head = '', css = 'css/static.css' }
     ${head}
     <title>${esc(title)}</title>
     <link rel="icon" href="data:image/svg+xml,${encodeURIComponent(LOGO.replace(' aria-hidden="true"', ' xmlns="http://www.w3.org/2000/svg"'))}">
-    <link rel="stylesheet" href="${css}?v=21">${css === 'css/static.css' ? `
+    <link rel="stylesheet" href="${css}?v=22">${css === 'css/static.css' ? `
     <script>try{if(localStorage.getItem('homeTheme')==='light')document.documentElement.dataset.theme='light'}catch(e){}</script>` : ''}
 </head>
 <body>
@@ -339,7 +339,7 @@ function renderHome(lang) {
                             </div>
                             <label>${t('landing.subject')}:<select name="subject">${subjects.map(key => `<option value="${key}">${t(`contact.subject.${key}`)}</option>`).join('')}</select></label>
                             <label>${t('landing.message')}:<textarea name="message" required maxlength="5000"></textarea></label>
-                            ${needsJs ? '<div class="turnstile"></div>' : ''}
+                            ${needsJs ? `<div class="turnstile-row"><div class="turnstile"></div><p class="turnstile-note">${t('contact.botNote')}</p></div>` : ''}
                             <p class="form-note">${t('contact.privacy')} <a href="${legalFile('privacy', lang)}">${t('contact.privacyLink')}</a></p>
                             <div class="form-foot">
                                 <p class="form-status" role="status" aria-live="polite"></p>
@@ -394,8 +394,8 @@ function frame(lang, { head, icons, title, flags, content, home = '', current = 
     <meta name="theme-color" content="#1a1a2e">
     <script>document.documentElement.classList.add('js');try{if(localStorage.getItem('homeTheme')==='light')document.documentElement.dataset.theme='light'}catch(e){}</script>${skip}
     <link rel="icon" href="data:image/svg+xml,${encodeURIComponent(LOGO.replace(' aria-hidden="true"', ' xmlns="http://www.w3.org/2000/svg"'))}">
-    <link rel="stylesheet" href="css/home.css?v=21">
-    <script type="module" src="js/home.js?v=21"></script>
+    <link rel="stylesheet" href="css/home.css?v=22">
+    <script type="module" src="js/home.js?v=22"></script>
 </head>
 <body>
     ${sprite(icons)}

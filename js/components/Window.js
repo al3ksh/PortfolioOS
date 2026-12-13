@@ -2,11 +2,11 @@
  * Window Component - Draggable, resizable window
  */
 
-import { Icons } from '../icons.js?v=21';
-import { WindowManager } from '../managers/WindowManager.js?v=21';
-import { SoundManager } from '../managers/SoundManager.js?v=21';
-import { Profile } from '../config.js?v=21';
-import { t } from '../i18n.js?v=21';
+import { Icons } from '../icons.js?v=22';
+import { WindowManager } from '../managers/WindowManager.js?v=22';
+import { SoundManager } from '../managers/SoundManager.js?v=22';
+import { Profile } from '../config.js?v=22';
+import { t } from '../i18n.js?v=22';
 
 export class Window {
     constructor(config) {
