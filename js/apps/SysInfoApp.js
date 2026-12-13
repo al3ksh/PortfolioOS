@@ -2,11 +2,11 @@
  * System Information App - Detailed "system" info with charts
  */
 
-import { Icons } from '../icons.js?v=22';
-import { t } from '../i18n.js?v=22';
-import { Profile, githubUrl } from '../config.js?v=22';
-import { WindowManager } from '../managers/WindowManager.js?v=22';
-import { SoundManager } from '../managers/SoundManager.js?v=22';
+import { Icons } from '../icons.js?v=23';
+import { t } from '../i18n.js?v=23';
+import { Profile, githubUrl } from '../config.js?v=23';
+import { WindowManager } from '../managers/WindowManager.js?v=23';
+import { SoundManager } from '../managers/SoundManager.js?v=23';
 
 export const SysInfoApp = {
     id: 'sysinfo',
@@ -355,7 +355,7 @@ Online: ${info.online ? 'Yes' : 'No'}
 
         navigator.clipboard.writeText(report).then(() => {
             SoundManager.play('chord');
-            import('../managers/DialogManager.js?v=22').then(({ DialogManager }) => {
+            import('../managers/DialogManager.js?v=23').then(({ DialogManager }) => {
                 DialogManager.alert(t('sysinfo.copied'), t('sysinfo.copiedTitle'));
             });
         });

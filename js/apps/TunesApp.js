@@ -4,7 +4,7 @@
  * Keys like the real thing: Z prev, X play, C pause, V stop, B next.
  */
 
-import { Icons } from '../icons.js?v=22';
+import { Icons } from '../icons.js?v=23';
 
 const TRACKS = [
     { file: 'audio/sky-high.opus', artist: 'Elektronomia', title: 'Sky High', duration: 238, kbps: 132 },

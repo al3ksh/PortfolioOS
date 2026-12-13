@@ -2,13 +2,13 @@
  * Portfolio App - Main Bento Grid portfolio
  */
 
-import { Icons } from '../icons.js?v=22';
-import { WindowManager } from '../managers/WindowManager.js?v=22';
-import { Profile, githubUrl, featuredProjects } from '../config.js?v=22';
-import { t, loc, lang } from '../i18n.js?v=22';
-import { openCv } from './PrinterApp.js?v=22';
-import { mountFace } from '../face.js?v=22';
-import { loadRepositories } from './ProjectsApp.js?v=22';
+import { Icons } from '../icons.js?v=23';
+import { WindowManager } from '../managers/WindowManager.js?v=23';
+import { Profile, githubUrl, featuredProjects } from '../config.js?v=23';
+import { t, loc, lang } from '../i18n.js?v=23';
+import { openCv } from './PrinterApp.js?v=23';
+import { mountFace } from '../face.js?v=23';
+import { loadRepositories } from './ProjectsApp.js?v=23';
 
 const projectItems = projects => projects.map(project => `
     <div class="project-item">

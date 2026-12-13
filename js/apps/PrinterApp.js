@@ -5,11 +5,11 @@
  * printText() sends any text file from the shared disk (Notepad, Explorer, Terminal).
  */
 
-import { Icons } from '../icons.js?v=22';
-import { t, lang } from '../i18n.js?v=22';
-import { WIDTH, center, cvLines } from '../cvText.js?v=22';
-import { SoundManager } from '../managers/SoundManager.js?v=22';
-import { WindowManager } from '../managers/WindowManager.js?v=22';
+import { Icons } from '../icons.js?v=23';
+import { t, lang } from '../i18n.js?v=23';
+import { WIDTH, center, cvLines } from '../cvText.js?v=23';
+import { SoundManager } from '../managers/SoundManager.js?v=23';
+import { WindowManager } from '../managers/WindowManager.js?v=23';
 
 const CHARS_PER_TICK = 6;
 const TICK_MS = 16;

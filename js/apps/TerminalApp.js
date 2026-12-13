@@ -3,16 +3,16 @@
  * Works on the same disk as Explorer and Notepad (js/vfs.js).
  */
 
-import { Icons } from '../icons.js?v=22';
-import { WindowManager } from '../managers/WindowManager.js?v=22';
-import { SoundManager } from '../managers/SoundManager.js?v=22';
-import { Profile, githubUrl } from '../config.js?v=22';
-import { VFS } from '../vfs.js?v=22';
-import { NotepadApp } from './NotepadApp.js?v=22';
-import { CodeApp } from './CodeApp.js?v=22';
-import { printText } from './PrinterApp.js?v=22';
-import { DESKTOP_APPS } from '../desktopApps.js?v=22';
-import { funCommands, CANCEL } from './terminalFun.js?v=22';
+import { Icons } from '../icons.js?v=23';
+import { WindowManager } from '../managers/WindowManager.js?v=23';
+import { SoundManager } from '../managers/SoundManager.js?v=23';
+import { Profile, githubUrl } from '../config.js?v=23';
+import { VFS } from '../vfs.js?v=23';
+import { NotepadApp } from './NotepadApp.js?v=23';
+import { CodeApp } from './CodeApp.js?v=23';
+import { printText } from './PrinterApp.js?v=23';
+import { DESKTOP_APPS } from '../desktopApps.js?v=23';
+import { funCommands, CANCEL } from './terminalFun.js?v=23';
 
 // "open blocks", "open blocks.exe", "open tetris", "open task manager": every app on the desktop
 const appNames = () => Object.fromEntries(DESKTOP_APPS.flatMap(app => [
@@ -313,7 +313,7 @@ Portfolio OS [Version 1.0.2026]
 
         doom: async () => {
             try {
-                const { playDoomIntro } = await import('../doomIntro.js?v=22');
+                const { playDoomIntro } = await import('../doomIntro.js?v=23');
                 playDoomIntro(() => document.querySelector('#window-terminal #terminalInput')?.focus());
             } catch (err) {
                 console.error('DOOM failed to load:', err);

@@ -3,10 +3,10 @@
  * Opened from Projects.exe via ProjectViewerApp.open(repository).
  */
 
-import { Icons } from '../icons.js?v=22';
-import { WindowManager } from '../managers/WindowManager.js?v=22';
-import { renderMarkdown } from '../markdown.js?v=22';
-import { t, loc } from '../i18n.js?v=22';
+import { Icons } from '../icons.js?v=23';
+import { WindowManager } from '../managers/WindowManager.js?v=23';
+import { renderMarkdown } from '../markdown.js?v=23';
+import { t, loc } from '../i18n.js?v=23';
 
 const escapeHtml = value => String(value ?? '').replace(/[&<>"']/g, char => ({
     '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'

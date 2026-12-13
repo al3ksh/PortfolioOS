@@ -5,7 +5,7 @@
  * poked. Rendering is plain text in a <pre>, so it keeps the retro look.
  */
 
-import { t } from './i18n.js?v=22';
+import { t } from './i18n.js?v=23';
 
 const WIDTH = 14;
 const EYES_OPEN = '  ◉    ◉  ';

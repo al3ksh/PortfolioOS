@@ -2,12 +2,12 @@
  * Desktop Icon Component - Grid-based with drag & drop
  */
 
-import { WindowManager } from '../managers/WindowManager.js?v=22';
-import { SoundManager } from '../managers/SoundManager.js?v=22';
-import { DesktopGridManager } from '../managers/DesktopGridManager.js?v=22';
-import { Icons } from '../icons.js?v=22';
-import { t } from '../i18n.js?v=22';
-import { VFS } from '../vfs.js?v=22';
+import { WindowManager } from '../managers/WindowManager.js?v=23';
+import { SoundManager } from '../managers/SoundManager.js?v=23';
+import { DesktopGridManager } from '../managers/DesktopGridManager.js?v=23';
+import { Icons } from '../icons.js?v=23';
+import { t } from '../i18n.js?v=23';
+import { VFS } from '../vfs.js?v=23';
 
 const RECYCLE_ID = 'icon-recycle';
 
@@ -250,7 +250,7 @@ export class DesktopIcon {
         const items = [
             { label: t('recycle.open'), icon: Icons.ctxOpen, action: () => this.open() },
             isBin
-                ? { label: t('recycle.emptyBin'), icon: Icons.actTrash, disabled: !VFS.bin.length, action: () => import('../apps/RecycleApp.js?v=22').then(({ RecycleApp }) => RecycleApp.emptyBin()) }
+                ? { label: t('recycle.emptyBin'), icon: Icons.actTrash, disabled: !VFS.bin.length, action: () => import('../apps/RecycleApp.js?v=23').then(({ RecycleApp }) => RecycleApp.emptyBin()) }
                 : { label: t('recycle.delete'), icon: Icons.actTrash, action: () => this.throwAway() },
             { type: 'separator' },
             { label: t('recycle.properties'), icon: Icons.ctxProps, action: () => this.showProperties() }
@@ -308,9 +308,9 @@ export class DesktopIcon {
     }
 
     showProperties() {
-        import('../apps/index.js?v=22').then(module => {
+        import('../apps/index.js?v=23').then(module => {
             const app = module.Apps[this.appId];
-            import('../managers/DialogManager.js?v=22').then(({ DialogManager }) => {
+            import('../managers/DialogManager.js?v=23').then(({ DialogManager }) => {
                 DialogManager.info({
                     [t('dlg.name')]: this.title,
                     [t('dlg.type')]: t('dlg.application'),

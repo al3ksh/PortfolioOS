@@ -3,13 +3,13 @@
  * Explorer and the Terminal open files here; Save writes back to the same disk.
  */
 
-import { Icons } from '../icons.js?v=22';
-import { t } from '../i18n.js?v=22';
-import { SoundManager } from '../managers/SoundManager.js?v=22';
-import { DialogManager } from '../managers/DialogManager.js?v=22';
-import { WindowManager } from '../managers/WindowManager.js?v=22';
-import { VFS } from '../vfs.js?v=22';
-import { printText } from './PrinterApp.js?v=22';
+import { Icons } from '../icons.js?v=23';
+import { t } from '../i18n.js?v=23';
+import { SoundManager } from '../managers/SoundManager.js?v=23';
+import { DialogManager } from '../managers/DialogManager.js?v=23';
+import { WindowManager } from '../managers/WindowManager.js?v=23';
+import { VFS } from '../vfs.js?v=23';
+import { printText } from './PrinterApp.js?v=23';
 
 const CONTENT_KEY = 'notepad-content';
 const PATH_KEY = 'notepad-path';

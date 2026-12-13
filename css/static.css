@@ -78,7 +78,9 @@ body { margin: 0; background: var(--desk); }
 .static-titlebar-text { flex: 1; }
 
 .static-page .static-button {
-    display: inline-block;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
     padding: 5px 18px;
     background: var(--gray);
     color: var(--ink);
@@ -90,6 +92,7 @@ body { margin: 0; background: var(--desk); }
     cursor: pointer;
 }
 
+.static-page .static-button svg { width: 16px; height: 16px; flex-shrink: 0; }
 .static-page .static-button:active { border-color: var(--lo) var(--hi) var(--hi) var(--lo); }
 
 .static-dialog {

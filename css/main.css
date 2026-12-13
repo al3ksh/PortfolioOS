@@ -2,13 +2,13 @@
    WIN 3.1 PORTFOLIO OS - MAIN STYLESHEET
    ============================================ */
 
-@import url('variables.css?v=22');
-@import url('base.css?v=22');
-@import url('boot.css?v=22');
-@import url('desktop.css?v=22');
-@import url('window.css?v=22');
-@import url('components.css?v=22');
-@import url('apps.css?v=22');
+@import url('variables.css?v=23');
+@import url('base.css?v=23');
+@import url('boot.css?v=23');
+@import url('desktop.css?v=23');
+@import url('window.css?v=23');
+@import url('components.css?v=23');
+@import url('apps.css?v=23');
 
 /* ============================================
    MOBILE RESPONSIVE STYLES

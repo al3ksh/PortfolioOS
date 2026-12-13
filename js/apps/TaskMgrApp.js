@@ -2,10 +2,10 @@
  * Task Manager App - Shows running processes
  */
 
-import { Icons } from '../icons.js?v=22';
-import { t } from '../i18n.js?v=22';
-import { WindowManager } from '../managers/WindowManager.js?v=22';
-import { SoundManager } from '../managers/SoundManager.js?v=22';
+import { Icons } from '../icons.js?v=23';
+import { t } from '../i18n.js?v=23';
+import { WindowManager } from '../managers/WindowManager.js?v=23';
+import { SoundManager } from '../managers/SoundManager.js?v=23';
 
 export const TaskMgrApp = {
     id: 'taskmgr',
@@ -265,7 +265,7 @@ export const TaskMgrApp = {
             if (isCritical) {
                 // Show warning first
                 SoundManager.play('error');
-                const { DialogManager } = await import('../managers/DialogManager.js?v=22');
+                const { DialogManager } = await import('../managers/DialogManager.js?v=23');
                 const confirmed = await DialogManager.confirm(t('taskmgr.endWarn', { name }), t('taskmgr.endTitle'));
                 
                 if (confirmed) {

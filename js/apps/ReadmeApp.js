@@ -2,9 +2,9 @@
  * README App - a short guide to the desktop
  */
 
-import { Icons } from '../icons.js?v=22';
-import { t, loc } from '../i18n.js?v=22';
-import { Profile, githubUrl } from '../config.js?v=22';
+import { Icons } from '../icons.js?v=23';
+import { t, loc } from '../i18n.js?v=23';
+import { Profile, githubUrl } from '../config.js?v=23';
 
 const GROUPS = [
     { title: 'readme.group.about', apps: [['portfolio', 'Portfolio.exe'], ['projects', 'Projects.exe'], ['network', 'Network.exe'], ['contact', 'Contact.exe'], ['simplemode', 'Simple View']] },

@@ -142,7 +142,7 @@ function standalonePage(lang, { title, body, head = '', css = 'css/static.css' }
     ${head}
     <title>${esc(title)}</title>
     <link rel="icon" href="data:image/svg+xml,${encodeURIComponent(LOGO.replace(' aria-hidden="true"', ' xmlns="http://www.w3.org/2000/svg"'))}">
-    <link rel="stylesheet" href="${css}?v=22">${css.endsWith('css/static.css') ? `
+    <link rel="stylesheet" href="${css}?v=23">${css.endsWith('css/static.css') ? `
     <script>try{if(localStorage.getItem('homeTheme')==='light')document.documentElement.dataset.theme='light'}catch(e){}</script>` : ''}
 </head>
 <body>
@@ -394,8 +394,8 @@ function frame(lang, { head, icons, title, flags, content, home = '', current = 
     <meta name="theme-color" content="#1a1a2e">
     <script>document.documentElement.classList.add('js');try{if(localStorage.getItem('homeTheme')==='light')document.documentElement.dataset.theme='light'}catch(e){}</script>${skip}
     <link rel="icon" href="data:image/svg+xml,${encodeURIComponent(LOGO.replace(' aria-hidden="true"', ' xmlns="http://www.w3.org/2000/svg"'))}">
-    <link rel="stylesheet" href="css/home.css?v=22">
-    <script type="module" src="js/home.js?v=22"></script>
+    <link rel="stylesheet" href="css/home.css?v=23">
+    <script type="module" src="js/home.js?v=23"></script>
 </head>
 <body>
     ${sprite(icons)}
@@ -668,7 +668,7 @@ function renderReply(lang, kind) {
                 <div>
                     <p>${t(`${kind}.body`)}</p>
                     ${kind === 'error' ? `<p><a href="mailto:${esc(Profile.contact.email)}">${esc(Profile.contact.email)}</a></p>` : ''}
-                    <a class="static-button" href="${back}">${t('sent.back')}</a>
+                    <a class="static-button" href="${back}">${Icons.navBack}${t('sent.back')}</a>
                 </div>
             </div>
         </div>
@@ -689,7 +689,7 @@ function renderNotFound() {
                 <div>
                     <p>${tr('en', 'notfound.body')}</p>
                     <p lang="pl">${tr('pl', 'notfound.body')}</p>
-                    <a class="static-button" href="/">${tr('en', 'sent.back')}</a>
+                    <a class="static-button" href="/">${Icons.navBack}${tr('en', 'sent.back')}</a>
                 </div>
             </div>
         </div>

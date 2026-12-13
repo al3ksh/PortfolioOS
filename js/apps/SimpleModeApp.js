@@ -7,9 +7,9 @@
  * and its links open in a new tab.
  */
 
-import { Icons } from '../icons.js?v=22';
-import { PortfolioApp } from './PortfolioApp.js?v=22';
-import { t, lang } from '../i18n.js?v=22';
+import { Icons } from '../icons.js?v=23';
+import { PortfolioApp } from './PortfolioApp.js?v=23';
+import { t, lang } from '../i18n.js?v=23';
 
 const cvFile = () => (lang === 'pl' ? 'cv.pl.html' : 'cv.html');
 const frame = () => document.querySelector('#window-simplemode .simplemode-frame');

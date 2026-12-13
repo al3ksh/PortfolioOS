@@ -2,11 +2,11 @@
  * Contact App - Contact form with email simulation
  */
 
-import { Icons } from '../icons.js?v=22';
-import { Profile, githubUrl } from '../config.js?v=22';
-import { t, lang } from '../i18n.js?v=22';
-import { SoundManager } from '../managers/SoundManager.js?v=22';
-import { enhanceSelects } from '../winSelect.js?v=22';
+import { Icons } from '../icons.js?v=23';
+import { Profile, githubUrl } from '../config.js?v=23';
+import { t, lang } from '../i18n.js?v=23';
+import { SoundManager } from '../managers/SoundManager.js?v=23';
+import { enhanceSelects } from '../winSelect.js?v=23';
 
 const escapeHtml = (value) => {
     const div = document.createElement('div');

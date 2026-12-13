@@ -2,8 +2,8 @@
  * Dialog Manager - Custom modal dialogs instead of native JS alerts/confirms/prompts
  */
 
-import { SoundManager } from './SoundManager.js?v=22';
-import { t } from '../i18n.js?v=22';
+import { SoundManager } from './SoundManager.js?v=23';
+import { t } from '../i18n.js?v=23';
 
 class DialogManagerClass {
     constructor() {
